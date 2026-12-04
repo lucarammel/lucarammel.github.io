@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:28:55.290Z",
+  "generatedAt": "2026-12-04T13:58:55.395Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -8,20 +8,6 @@
     "short_term": {
       "artists": [
         {
-          "id": "3jNkaOXasoc7RsxdchvEVq",
-          "name": "Chase & Status",
-          "image": "https://i.scdn.co/image/ab67616100005174f90a880bf5313e0eb14c05c9",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
-        },
-        {
-          "id": "3QVolfxko2UyCOtexhVTli",
-          "name": "Angèle",
-          "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
-        },
-        {
           "id": "62Jwsvqi7hW8TR9rAcfBXY",
           "name": "Grandbrothers",
           "image": "https://i.scdn.co/image/ab676161000051743608e4c8894908499146d5f3",
@@ -29,11 +15,11 @@
           "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
-          "id": "3CnCGFxXbOA8bAK54jR8js",
-          "name": "Vald",
-          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "id": "3jNkaOXasoc7RsxdchvEVq",
+          "name": "Chase & Status",
+          "image": "https://i.scdn.co/image/ab67616100005174f90a880bf5313e0eb14c05c9",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
+          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
         },
         {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
@@ -43,11 +29,25 @@
           "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
         },
         {
+          "id": "3QVolfxko2UyCOtexhVTli",
+          "name": "Angèle",
+          "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
+        },
+        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
           "genres": [],
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
+        },
+        {
+          "id": "3CnCGFxXbOA8bAK54jR8js",
+          "name": "Vald",
+          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
         },
         {
           "id": "3YBJLs7RqR0aPGBgU27nDh",
@@ -64,6 +64,20 @@
           "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
         },
         {
+          "id": "3ZpEKRjHaHANcpk10u6Ntq",
+          "name": "Ayra Starr",
+          "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
+          "id": "4FpJcNgOvIpSBeJgRg3OfN",
+          "name": "Orelsan",
+          "image": "https://i.scdn.co/image/ab676161000051742b44dbe96b6b8e5261e142b1",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN"
+        },
+        {
           "id": "3Rq3YOF9YG9YfCWD4D56RZ",
           "name": "Nujabes",
           "image": "https://i.scdn.co/image/ab6761610000517457f19d2f179b00207bfb3155",
@@ -76,20 +90,6 @@
           "image": "https://i.scdn.co/image/ab6761610000517451767bb5e3e3add66699344b",
           "genres": [],
           "url": "https://open.spotify.com/artist/3NH8t45zOTqzlZgBvZRjvB"
-        },
-        {
-          "id": "69irZ4R8OsrLHjr6VmMmMg",
-          "name": "Gaël Faye",
-          "image": "https://i.scdn.co/image/ab67616100005174a2ce2feff39fb04351c7c803",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/69irZ4R8OsrLHjr6VmMmMg"
-        },
-        {
-          "id": "4wuKH89QtnyauwNpBMp5RP",
-          "name": "Hugo TSR",
-          "image": "https://i.scdn.co/image/ab676161000051747b846213f449747670c01c4e",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4wuKH89QtnyauwNpBMp5RP"
         }
       ],
       "tracks": [
@@ -105,18 +105,6 @@
           "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
         },
         {
-          "id": "6TlFnB8GBrlILKv5qy27Sn",
-          "name": "Selecta (feat. Stefflon Don)",
-          "artists": [
-            "Chase & Status",
-            "Stefflon Don"
-          ],
-          "album": "2 RUFF, Vol. 1",
-          "image": "https://i.scdn.co/image/ab67616d00001e028a7fdf2de701f3ea4cfacfc1",
-          "durationMs": 189693,
-          "url": "https://open.spotify.com/track/6TlFnB8GBrlILKv5qy27Sn"
-        },
-        {
           "id": "3VFaV7Mw0di4XFE84eHnrC",
           "name": "Disconnect",
           "artists": [
@@ -129,15 +117,16 @@
           "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
         },
         {
-          "id": "3m1TLSxcCwT2CfIqKfQWuG",
-          "name": "Une seule vie",
+          "id": "6TlFnB8GBrlILKv5qy27Sn",
+          "name": "Selecta (feat. Stefflon Don)",
           "artists": [
-            "Angèle"
+            "Chase & Status",
+            "Stefflon Don"
           ],
-          "album": "Instinct",
-          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
-          "durationMs": 245606,
-          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
+          "album": "2 RUFF, Vol. 1",
+          "image": "https://i.scdn.co/image/ab67616d00001e028a7fdf2de701f3ea4cfacfc1",
+          "durationMs": 189693,
+          "url": "https://open.spotify.com/track/6TlFnB8GBrlILKv5qy27Sn"
         },
         {
           "id": "25LmqV3caGgXzyQqmCRYAz",
@@ -153,17 +142,6 @@
           "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
         },
         {
-          "id": "2kHnjvUOJzT81S4uSLQfM9",
-          "name": "Shoot",
-          "artists": [
-            "Yamê"
-          ],
-          "album": "ÉBĒM",
-          "image": "https://i.scdn.co/image/ab67616d00001e02153d9113264fb55b034f959c",
-          "durationMs": 214146,
-          "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
-        },
-        {
           "id": "6teRDIuCfiXgJe3QsKG41A",
           "name": "MON ROI",
           "artists": [
@@ -173,6 +151,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e027ac77fbc4c8a154b4ae66675",
           "durationMs": 196453,
           "url": "https://open.spotify.com/track/6teRDIuCfiXgJe3QsKG41A"
+        },
+        {
+          "id": "3m1TLSxcCwT2CfIqKfQWuG",
+          "name": "Une seule vie",
+          "artists": [
+            "Angèle"
+          ],
+          "album": "Instinct",
+          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
+          "durationMs": 245606,
+          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
         },
         {
           "id": "73ctrsmkdu7GJS1as79hPu",
@@ -186,17 +175,6 @@
           "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
         },
         {
-          "id": "4OMLC6CWEqwCvfv289QNlw",
-          "name": "C63",
-          "artists": [
-            "Werenoi"
-          ],
-          "album": "Pyramide 2",
-          "image": "https://i.scdn.co/image/ab67616d00001e025e69d7a9159306d54ee54fd2",
-          "durationMs": 209000,
-          "url": "https://open.spotify.com/track/4OMLC6CWEqwCvfv289QNlw"
-        },
-        {
           "id": "0bqOf2AaPI7Sqpc39q8Y2b",
           "name": "Encore une fois",
           "artists": [
@@ -207,6 +185,28 @@
           "image": "https://i.scdn.co/image/ab67616d00001e022beb5502e2bf3f0dc99151d8",
           "durationMs": 181128,
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
+        },
+        {
+          "id": "2kHnjvUOJzT81S4uSLQfM9",
+          "name": "Shoot",
+          "artists": [
+            "Yamê"
+          ],
+          "album": "ÉBĒM",
+          "image": "https://i.scdn.co/image/ab67616d00001e02153d9113264fb55b034f959c",
+          "durationMs": 214146,
+          "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
+        },
+        {
+          "id": "762Qe3RJsoHw6NZPdplG0m",
+          "name": "First",
+          "artists": [
+            "Werenoi"
+          ],
+          "album": "Diamant Noir",
+          "image": "https://i.scdn.co/image/ab67616d00001e02f4aec0b976368624d9281ace",
+          "durationMs": 194086,
+          "url": "https://open.spotify.com/track/762Qe3RJsoHw6NZPdplG0m"
         }
       ]
     },
@@ -255,6 +255,13 @@
           "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
+          "id": "3ZpEKRjHaHANcpk10u6Ntq",
+          "name": "Ayra Starr",
+          "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
           "id": "0wiCfDEHaEcPkKZOi7Nivl",
           "name": "Yamê",
           "image": "https://i.scdn.co/image/ab67616100005174c3a0eb94567e31972529dffd",
@@ -269,6 +276,13 @@
           "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
         },
         {
+          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
+          "name": "RnBoi",
+          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+        },
+        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
@@ -281,20 +295,6 @@
           "image": "https://i.scdn.co/image/ab67616100005174f90a880bf5313e0eb14c05c9",
           "genres": [],
           "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
-        },
-        {
-          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
-          "name": "RnBoi",
-          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
-        },
-        {
-          "id": "3NH8t45zOTqzlZgBvZRjvB",
-          "name": "PNL",
-          "image": "https://i.scdn.co/image/ab6761610000517451767bb5e3e3add66699344b",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3NH8t45zOTqzlZgBvZRjvB"
         }
       ],
       "tracks": [
