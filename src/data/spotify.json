@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:58:55.395Z",
+  "generatedAt": "2026-12-07T16:40:43.891Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -15,13 +15,6 @@
           "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
-          "id": "3jNkaOXasoc7RsxdchvEVq",
-          "name": "Chase & Status",
-          "image": "https://i.scdn.co/image/ab67616100005174f90a880bf5313e0eb14c05c9",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
-        },
-        {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
           "name": "Damso",
           "image": "https://i.scdn.co/image/ab67616100005174301a9c599d85d89e7a90fed0",
@@ -29,11 +22,11 @@
           "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
         },
         {
-          "id": "3QVolfxko2UyCOtexhVTli",
-          "name": "Angèle",
-          "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
+          "id": "3CnCGFxXbOA8bAK54jR8js",
+          "name": "Vald",
+          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
+          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
         },
         {
           "id": "73mSg0dykFyhvU96tb5xQV",
@@ -43,11 +36,11 @@
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
         },
         {
-          "id": "3CnCGFxXbOA8bAK54jR8js",
-          "name": "Vald",
-          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "id": "3QVolfxko2UyCOtexhVTli",
+          "name": "Angèle",
+          "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
+          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
         },
         {
           "id": "3YBJLs7RqR0aPGBgU27nDh",
@@ -78,6 +71,13 @@
           "url": "https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN"
         },
         {
+          "id": "69irZ4R8OsrLHjr6VmMmMg",
+          "name": "Gaël Faye",
+          "image": "https://i.scdn.co/image/ab67616100005174a2ce2feff39fb04351c7c803",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/69irZ4R8OsrLHjr6VmMmMg"
+        },
+        {
           "id": "3Rq3YOF9YG9YfCWD4D56RZ",
           "name": "Nujabes",
           "image": "https://i.scdn.co/image/ab6761610000517457f19d2f179b00207bfb3155",
@@ -85,11 +85,11 @@
           "url": "https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ"
         },
         {
-          "id": "3NH8t45zOTqzlZgBvZRjvB",
-          "name": "PNL",
-          "image": "https://i.scdn.co/image/ab6761610000517451767bb5e3e3add66699344b",
+          "id": "58wXmynHaAWI5hwlPZP3qL",
+          "name": "Booba",
+          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3NH8t45zOTqzlZgBvZRjvB"
+          "url": "https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL"
         }
       ],
       "tracks": [
@@ -117,53 +117,6 @@
           "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
         },
         {
-          "id": "6TlFnB8GBrlILKv5qy27Sn",
-          "name": "Selecta (feat. Stefflon Don)",
-          "artists": [
-            "Chase & Status",
-            "Stefflon Don"
-          ],
-          "album": "2 RUFF, Vol. 1",
-          "image": "https://i.scdn.co/image/ab67616d00001e028a7fdf2de701f3ea4cfacfc1",
-          "durationMs": 189693,
-          "url": "https://open.spotify.com/track/6TlFnB8GBrlILKv5qy27Sn"
-        },
-        {
-          "id": "25LmqV3caGgXzyQqmCRYAz",
-          "name": "FBI",
-          "artists": [
-            "La Mano 1.9",
-            "Ninho",
-            "Play to Sky"
-          ],
-          "album": "FBI",
-          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
-          "durationMs": 187826,
-          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
-        },
-        {
-          "id": "6teRDIuCfiXgJe3QsKG41A",
-          "name": "MON ROI",
-          "artists": [
-            "Youssoupha"
-          ],
-          "album": "NEPTUNE TERMINUS",
-          "image": "https://i.scdn.co/image/ab67616d00001e027ac77fbc4c8a154b4ae66675",
-          "durationMs": 196453,
-          "url": "https://open.spotify.com/track/6teRDIuCfiXgJe3QsKG41A"
-        },
-        {
-          "id": "3m1TLSxcCwT2CfIqKfQWuG",
-          "name": "Une seule vie",
-          "artists": [
-            "Angèle"
-          ],
-          "album": "Instinct",
-          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
-          "durationMs": 245606,
-          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
-        },
-        {
           "id": "73ctrsmkdu7GJS1as79hPu",
           "name": "C'est tout moi",
           "artists": [
@@ -187,6 +140,34 @@
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
         },
         {
+          "id": "25LmqV3caGgXzyQqmCRYAz",
+          "name": "FBI",
+          "artists": [
+            "La Mano 1.9",
+            "Ninho",
+            "Play to Sky"
+          ],
+          "album": "FBI",
+          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
+          "durationMs": 187826,
+          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
+        },
+        {
+          "id": "4HCOHRCSQelz2GPX8iTamO",
+          "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+          "artists": [
+            "Justice",
+            "Tame Impala",
+            "SZA",
+            "Grand Theft Auto VI",
+            "King Gizzard & The Lizard Wizard"
+          ],
+          "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+          "image": "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
+          "durationMs": 224877,
+          "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+        },
+        {
           "id": "2kHnjvUOJzT81S4uSLQfM9",
           "name": "Shoot",
           "artists": [
@@ -196,6 +177,28 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02153d9113264fb55b034f959c",
           "durationMs": 214146,
           "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
+        },
+        {
+          "id": "6teRDIuCfiXgJe3QsKG41A",
+          "name": "MON ROI",
+          "artists": [
+            "Youssoupha"
+          ],
+          "album": "NEPTUNE TERMINUS",
+          "image": "https://i.scdn.co/image/ab67616d00001e027ac77fbc4c8a154b4ae66675",
+          "durationMs": 196453,
+          "url": "https://open.spotify.com/track/6teRDIuCfiXgJe3QsKG41A"
+        },
+        {
+          "id": "3m1TLSxcCwT2CfIqKfQWuG",
+          "name": "Une seule vie",
+          "artists": [
+            "Angèle"
+          ],
+          "album": "Instinct",
+          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
+          "durationMs": 245606,
+          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
         },
         {
           "id": "762Qe3RJsoHw6NZPdplG0m",
@@ -475,18 +478,18 @@
           "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
-          "id": "1U1el3k54VvEUzo3ybLPlM",
-          "name": "Kali Uchis",
-          "image": "https://i.scdn.co/image/ab6761610000517437cfef7964da2f1b983b0279",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
-        },
-        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
           "genres": [],
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
+        },
+        {
+          "id": "1U1el3k54VvEUzo3ybLPlM",
+          "name": "Kali Uchis",
+          "image": "https://i.scdn.co/image/ab6761610000517437cfef7964da2f1b983b0279",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
         },
         {
           "id": "1DxLCyH42yaHKGK3cl5bvG",
@@ -496,11 +499,11 @@
           "url": "https://open.spotify.com/artist/1DxLCyH42yaHKGK3cl5bvG"
         },
         {
-          "id": "5If5Tdg66Q5X3L57G7A6Pn",
-          "name": "Thylacine",
-          "image": "https://i.scdn.co/image/ab67616100005174559ebf9ae5c8a573d3600b33",
+          "id": "1lAvOODEAbUI5b51WRBbdx",
+          "name": "Darci",
+          "image": "https://i.scdn.co/image/ab6761610000517420c2518bdcdeb36f426e0566",
           "genres": [],
-          "url": "https://open.spotify.com/artist/5If5Tdg66Q5X3L57G7A6Pn"
+          "url": "https://open.spotify.com/artist/1lAvOODEAbUI5b51WRBbdx"
         }
       ],
       "tracks": [
