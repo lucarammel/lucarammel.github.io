@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:40:43.891Z",
+  "generatedAt": "2026-12-10T20:36:14.860Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -50,6 +50,20 @@
           "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
         },
         {
+          "id": "4wuKH89QtnyauwNpBMp5RP",
+          "name": "Hugo TSR",
+          "image": "https://i.scdn.co/image/ab676161000051747b846213f449747670c01c4e",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4wuKH89QtnyauwNpBMp5RP"
+        },
+        {
+          "id": "69irZ4R8OsrLHjr6VmMmMg",
+          "name": "Gaël Faye",
+          "image": "https://i.scdn.co/image/ab67616100005174a2ce2feff39fb04351c7c803",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/69irZ4R8OsrLHjr6VmMmMg"
+        },
+        {
           "id": "4ueh4hmRvt62k4BgP8dIS0",
           "name": "Adèle Castillon",
           "image": "https://i.scdn.co/image/ab67616100005174a7e7b56c29fe9fd35e02db61",
@@ -71,25 +85,11 @@
           "url": "https://open.spotify.com/artist/4FpJcNgOvIpSBeJgRg3OfN"
         },
         {
-          "id": "69irZ4R8OsrLHjr6VmMmMg",
-          "name": "Gaël Faye",
-          "image": "https://i.scdn.co/image/ab67616100005174a2ce2feff39fb04351c7c803",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/69irZ4R8OsrLHjr6VmMmMg"
-        },
-        {
           "id": "3Rq3YOF9YG9YfCWD4D56RZ",
           "name": "Nujabes",
           "image": "https://i.scdn.co/image/ab6761610000517457f19d2f179b00207bfb3155",
           "genres": [],
           "url": "https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ"
-        },
-        {
-          "id": "58wXmynHaAWI5hwlPZP3qL",
-          "name": "Booba",
-          "image": "https://i.scdn.co/image/ab6761610000517496b3ab10e89bad078d125c3a",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/58wXmynHaAWI5hwlPZP3qL"
         }
       ],
       "tracks": [
@@ -105,16 +105,32 @@
           "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
         },
         {
-          "id": "3VFaV7Mw0di4XFE84eHnrC",
-          "name": "Disconnect",
+          "id": "4HCOHRCSQelz2GPX8iTamO",
+          "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
           "artists": [
-            "Becky Hill",
-            "Chase & Status"
+            "Justice",
+            "Tame Impala",
+            "SZA",
+            "Grand Theft Auto VI",
+            "King Gizzard & The Lizard Wizard"
           ],
-          "album": "Believe Me Now?",
-          "image": "https://i.scdn.co/image/ab67616d00001e02d621943311379ba32915a226",
-          "durationMs": 164914,
-          "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
+          "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+          "image": "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
+          "durationMs": 224877,
+          "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+        },
+        {
+          "id": "25LmqV3caGgXzyQqmCRYAz",
+          "name": "FBI",
+          "artists": [
+            "La Mano 1.9",
+            "Ninho",
+            "Play to Sky"
+          ],
+          "album": "FBI",
+          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
+          "durationMs": 187826,
+          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
         },
         {
           "id": "73ctrsmkdu7GJS1as79hPu",
@@ -140,32 +156,15 @@
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
         },
         {
-          "id": "25LmqV3caGgXzyQqmCRYAz",
-          "name": "FBI",
+          "id": "3m1TLSxcCwT2CfIqKfQWuG",
+          "name": "Une seule vie",
           "artists": [
-            "La Mano 1.9",
-            "Ninho",
-            "Play to Sky"
+            "Angèle"
           ],
-          "album": "FBI",
-          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
-          "durationMs": 187826,
-          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
-        },
-        {
-          "id": "4HCOHRCSQelz2GPX8iTamO",
-          "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-          "artists": [
-            "Justice",
-            "Tame Impala",
-            "SZA",
-            "Grand Theft Auto VI",
-            "King Gizzard & The Lizard Wizard"
-          ],
-          "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-          "image": "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
-          "durationMs": 224877,
-          "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+          "album": "Instinct",
+          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
+          "durationMs": 245606,
+          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
         },
         {
           "id": "2kHnjvUOJzT81S4uSLQfM9",
@@ -179,6 +178,18 @@
           "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
         },
         {
+          "id": "3VFaV7Mw0di4XFE84eHnrC",
+          "name": "Disconnect",
+          "artists": [
+            "Becky Hill",
+            "Chase & Status"
+          ],
+          "album": "Believe Me Now?",
+          "image": "https://i.scdn.co/image/ab67616d00001e02d621943311379ba32915a226",
+          "durationMs": 164914,
+          "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
+        },
+        {
           "id": "6teRDIuCfiXgJe3QsKG41A",
           "name": "MON ROI",
           "artists": [
@@ -190,37 +201,26 @@
           "url": "https://open.spotify.com/track/6teRDIuCfiXgJe3QsKG41A"
         },
         {
-          "id": "3m1TLSxcCwT2CfIqKfQWuG",
-          "name": "Une seule vie",
-          "artists": [
-            "Angèle"
-          ],
-          "album": "Instinct",
-          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
-          "durationMs": 245606,
-          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
-        },
-        {
-          "id": "762Qe3RJsoHw6NZPdplG0m",
-          "name": "First",
+          "id": "4OMLC6CWEqwCvfv289QNlw",
+          "name": "C63",
           "artists": [
             "Werenoi"
           ],
-          "album": "Diamant Noir",
-          "image": "https://i.scdn.co/image/ab67616d00001e02f4aec0b976368624d9281ace",
-          "durationMs": 194086,
-          "url": "https://open.spotify.com/track/762Qe3RJsoHw6NZPdplG0m"
+          "album": "Pyramide 2",
+          "image": "https://i.scdn.co/image/ab67616d00001e025e69d7a9159306d54ee54fd2",
+          "durationMs": 209000,
+          "url": "https://open.spotify.com/track/4OMLC6CWEqwCvfv289QNlw"
         }
       ]
     },
     "medium_term": {
       "artists": [
         {
-          "id": "4azuvIO6w5uQmthX95jfL8",
-          "name": "arøne",
-          "image": "https://i.scdn.co/image/ab6761610000517451b8e4fc1a0151ce42c1f9a4",
+          "id": "62Jwsvqi7hW8TR9rAcfBXY",
+          "name": "Grandbrothers",
+          "image": "https://i.scdn.co/image/ab676161000051743608e4c8894908499146d5f3",
           "genres": [],
-          "url": "https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8"
+          "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
           "id": "3QVolfxko2UyCOtexhVTli",
@@ -228,13 +228,6 @@
           "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
           "genres": [],
           "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
-        },
-        {
-          "id": "62Jwsvqi7hW8TR9rAcfBXY",
-          "name": "Grandbrothers",
-          "image": "https://i.scdn.co/image/ab676161000051743608e4c8894908499146d5f3",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
@@ -258,6 +251,13 @@
           "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
+          "id": "4azuvIO6w5uQmthX95jfL8",
+          "name": "arøne",
+          "image": "https://i.scdn.co/image/ab6761610000517451b8e4fc1a0151ce42c1f9a4",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8"
+        },
+        {
           "id": "3ZpEKRjHaHANcpk10u6Ntq",
           "name": "Ayra Starr",
           "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
@@ -267,7 +267,7 @@
         {
           "id": "0wiCfDEHaEcPkKZOi7Nivl",
           "name": "Yamê",
-          "image": "https://i.scdn.co/image/ab67616100005174c3a0eb94567e31972529dffd",
+          "image": "https://i.scdn.co/image/ab67616100005174b991a7e7afe71b75704535a7",
           "genres": [],
           "url": "https://open.spotify.com/artist/0wiCfDEHaEcPkKZOi7Nivl"
         },
@@ -279,18 +279,18 @@
           "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
         },
         {
-          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
-          "name": "RnBoi",
-          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
-        },
-        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
           "genres": [],
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
+        },
+        {
+          "id": "3CnCGFxXbOA8bAK54jR8js",
+          "name": "Vald",
+          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
         },
         {
           "id": "3jNkaOXasoc7RsxdchvEVq",
@@ -313,17 +313,6 @@
           "url": "https://open.spotify.com/track/3TVUW7bJJWDOonkVCZxfLV"
         },
         {
-          "id": "0I6ak8nLMqI4k233VOBVCd",
-          "name": "Été avec toi",
-          "artists": [
-            "Adèle Castillon"
-          ],
-          "album": "(Re)belle",
-          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
-          "durationMs": 189266,
-          "url": "https://open.spotify.com/track/0I6ak8nLMqI4k233VOBVCd"
-        },
-        {
           "id": "25LmqV3caGgXzyQqmCRYAz",
           "name": "FBI",
           "artists": [
@@ -335,6 +324,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
           "durationMs": 187826,
           "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
+        },
+        {
+          "id": "0I6ak8nLMqI4k233VOBVCd",
+          "name": "Été avec toi",
+          "artists": [
+            "Adèle Castillon"
+          ],
+          "album": "(Re)belle",
+          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
+          "durationMs": 189266,
+          "url": "https://open.spotify.com/track/0I6ak8nLMqI4k233VOBVCd"
         },
         {
           "id": "6dnnAyesruZaUjJwr3yVL6",
@@ -362,28 +362,6 @@
           "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
         },
         {
-          "id": "5L76wuAiLp3sOTTipca1ux",
-          "name": "Sur la piste",
-          "artists": [
-            "Eva"
-          ],
-          "album": "SUMMERGIRL",
-          "image": "https://i.scdn.co/image/ab67616d00001e02e035df258c2bb085ce16d808",
-          "durationMs": 172725,
-          "url": "https://open.spotify.com/track/5L76wuAiLp3sOTTipca1ux"
-        },
-        {
-          "id": "71ZTMuiN83ayvXuuhk1l2X",
-          "name": "prouve moi que tu m'adores",
-          "artists": [
-            "arøne"
-          ],
-          "album": "prouve moi que tu m'adores",
-          "image": "https://i.scdn.co/image/ab67616d00001e023c07b7c49291f3f285932fc5",
-          "durationMs": 178364,
-          "url": "https://open.spotify.com/track/71ZTMuiN83ayvXuuhk1l2X"
-        },
-        {
           "id": "0GUyVnGA6NwwClgtaXgWU3",
           "name": "Etincelles",
           "artists": [
@@ -405,6 +383,28 @@
           "image": "https://i.scdn.co/image/ab67616d00001e0221fc8957d575e1ed7ab42594",
           "durationMs": 174493,
           "url": "https://open.spotify.com/track/4ffqxU54Ll4YRz5NVBe77w"
+        },
+        {
+          "id": "7wFxXTPnZOQ4z0AhPddq5n",
+          "name": "Dispense",
+          "artists": [
+            "Werenoi"
+          ],
+          "album": "Diamant Noir",
+          "image": "https://i.scdn.co/image/ab67616d00001e02f4aec0b976368624d9281ace",
+          "durationMs": 165581,
+          "url": "https://open.spotify.com/track/7wFxXTPnZOQ4z0AhPddq5n"
+        },
+        {
+          "id": "5alYJggAtauKHZa8zPlnxX",
+          "name": "Deux puis toujours",
+          "artists": [
+            "Arca M"
+          ],
+          "album": "Depuis toujours",
+          "image": "https://i.scdn.co/image/ab67616d00001e02afce7de0875c566fb93b0417",
+          "durationMs": 306666,
+          "url": "https://open.spotify.com/track/5alYJggAtauKHZa8zPlnxX"
         },
         {
           "id": "0898mJTnW06D7PZyduQMvO",

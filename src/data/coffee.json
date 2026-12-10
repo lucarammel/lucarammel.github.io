@@ -224,6 +224,14 @@
     "countryCode": "FR"
   },
   {
+    "name": "Cagibi",
+    "lat": 43.29089,
+    "lng": 5.37932,
+    "city": "Marseille",
+    "country": "France",
+    "countryCode": "FR"
+  },
+  {
     "name": "Deep Coffee Roasters",
     "lat": 43.293499,
     "lng": 5.375177,
@@ -443,6 +451,14 @@
     "name": "Geurimi",
     "lat": 48.856793,
     "lng": 2.358456,
+    "city": "Paris",
+    "country": "France",
+    "countryCode": "FR"
+  },
+  {
+    "name": "Helen's Book",
+    "lat": 48.83923,
+    "lng": 2.349162,
     "city": "Paris",
     "country": "France",
     "countryCode": "FR"
