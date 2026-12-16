@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:43:52.690Z",
+  "generatedAt": "2026-12-16T15:49:09.726Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -22,6 +22,13 @@
           "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
         },
         {
+          "id": "3ZpEKRjHaHANcpk10u6Ntq",
+          "name": "Ayra Starr",
+          "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
           "name": "Damso",
           "image": "https://i.scdn.co/image/ab67616100005174301a9c599d85d89e7a90fed0",
@@ -36,13 +43,6 @@
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
         },
         {
-          "id": "3QVolfxko2UyCOtexhVTli",
-          "name": "Angèle",
-          "image": "https://i.scdn.co/image/ab67616100005174a5396ab4c06009c05685d54d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3QVolfxko2UyCOtexhVTli"
-        },
-        {
           "id": "3CnCGFxXbOA8bAK54jR8js",
           "name": "Vald",
           "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
@@ -55,20 +55,6 @@
           "image": "https://i.scdn.co/image/ab676161000051747b846213f449747670c01c4e",
           "genres": [],
           "url": "https://open.spotify.com/artist/4wuKH89QtnyauwNpBMp5RP"
-        },
-        {
-          "id": "4ueh4hmRvt62k4BgP8dIS0",
-          "name": "Adèle Castillon",
-          "image": "https://i.scdn.co/image/ab67616100005174a7e7b56c29fe9fd35e02db61",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
-        },
-        {
-          "id": "3ZpEKRjHaHANcpk10u6Ntq",
-          "name": "Ayra Starr",
-          "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
         },
         {
           "id": "69irZ4R8OsrLHjr6VmMmMg",
@@ -90,20 +76,23 @@
           "image": "https://i.scdn.co/image/ab6761610000517457f19d2f179b00207bfb3155",
           "genres": [],
           "url": "https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ"
+        },
+        {
+          "id": "1gR0gsQYfi6joyO1dlp76N",
+          "name": "Justice",
+          "image": "https://i.scdn.co/image/ab6761610000517431f6a05c867dce1ef426c2e0",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+        },
+        {
+          "id": "5AAzeysphag0NxJxLbbVla",
+          "name": "Columbine",
+          "image": "https://i.scdn.co/image/ab67616100005174c7d564a07372c1cb0691872b",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/5AAzeysphag0NxJxLbbVla"
         }
       ],
       "tracks": [
-        {
-          "id": "3msSWckYk40B2YgYXXxI94",
-          "name": "Fade Away - MAPS Remix",
-          "artists": [
-            "Susanne Sundfør"
-          ],
-          "album": "Fade Away Remixes",
-          "image": "https://i.scdn.co/image/ab67616d00001e02521974280c4579478ce41c95",
-          "durationMs": 356729,
-          "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
-        },
         {
           "id": "0WEuqfPZ0VKCcvywq4BVEd",
           "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
@@ -120,6 +109,17 @@
           "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
         },
         {
+          "id": "3msSWckYk40B2YgYXXxI94",
+          "name": "Fade Away - MAPS Remix",
+          "artists": [
+            "Susanne Sundfør"
+          ],
+          "album": "Fade Away Remixes",
+          "image": "https://i.scdn.co/image/ab67616d00001e02521974280c4579478ce41c95",
+          "durationMs": 356729,
+          "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
+        },
+        {
           "id": "5pumvnQKWdPjszw7mj25vY",
           "name": "The Night's Coming (feat. Djo)",
           "artists": [
@@ -131,6 +131,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
           "durationMs": 258700,
           "url": "https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY"
+        },
+        {
+          "id": "6bCYN6hUp2VPgSe80Gt4q3",
+          "name": "KillingOnMyMind",
+          "artists": [
+            "ThxSoMch"
+          ],
+          "album": "KillingOnMyMind",
+          "image": "https://i.scdn.co/image/ab67616d00001e02e8eabd7c632f0bc497b6dc0a",
+          "durationMs": 128228,
+          "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
         },
         {
           "id": "0bqOf2AaPI7Sqpc39q8Y2b",
@@ -145,6 +156,17 @@
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
         },
         {
+          "id": "1N8TTK1Uoy7UvQNUazfUt5",
+          "name": "SPIT IN MY FACE!",
+          "artists": [
+            "ThxSoMch"
+          ],
+          "album": "SPIT IN MY FACE!",
+          "image": "https://i.scdn.co/image/ab67616d00001e02c2ca118136d81cbd2f3deefd",
+          "durationMs": 147874,
+          "url": "https://open.spotify.com/track/1N8TTK1Uoy7UvQNUazfUt5"
+        },
+        {
           "id": "73ctrsmkdu7GJS1as79hPu",
           "name": "C'est tout moi",
           "artists": [
@@ -156,26 +178,28 @@
           "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
         },
         {
-          "id": "6bCYN6hUp2VPgSe80Gt4q3",
-          "name": "KillingOnMyMind",
+          "id": "1tLg4ZwpX9RYhgMlAXpe9R",
+          "name": "Bloodflow",
           "artists": [
-            "ThxSoMch"
+            "Grandbrothers"
           ],
-          "album": "KillingOnMyMind",
-          "image": "https://i.scdn.co/image/ab67616d00001e02e8eabd7c632f0bc497b6dc0a",
-          "durationMs": 128228,
-          "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
+          "album": "Open",
+          "image": "https://i.scdn.co/image/ab67616d00001e021b77e0e49a1586c8c249d2ef",
+          "durationMs": 358468,
+          "url": "https://open.spotify.com/track/1tLg4ZwpX9RYhgMlAXpe9R"
         },
         {
-          "id": "2kHnjvUOJzT81S4uSLQfM9",
-          "name": "Shoot",
+          "id": "25LmqV3caGgXzyQqmCRYAz",
+          "name": "FBI",
           "artists": [
-            "Yamê"
+            "La Mano 1.9",
+            "Ninho",
+            "Play to Sky"
           ],
-          "album": "ÉBĒM",
-          "image": "https://i.scdn.co/image/ab67616d00001e02153d9113264fb55b034f959c",
-          "durationMs": 214146,
-          "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
+          "album": "FBI",
+          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
+          "durationMs": 187826,
+          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
         },
         {
           "id": "3VFaV7Mw0di4XFE84eHnrC",
@@ -188,28 +212,6 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02d621943311379ba32915a226",
           "durationMs": 164914,
           "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
-        },
-        {
-          "id": "6teRDIuCfiXgJe3QsKG41A",
-          "name": "MON ROI",
-          "artists": [
-            "Youssoupha"
-          ],
-          "album": "NEPTUNE TERMINUS",
-          "image": "https://i.scdn.co/image/ab67616d00001e027ac77fbc4c8a154b4ae66675",
-          "durationMs": 196453,
-          "url": "https://open.spotify.com/track/6teRDIuCfiXgJe3QsKG41A"
-        },
-        {
-          "id": "3m1TLSxcCwT2CfIqKfQWuG",
-          "name": "Une seule vie",
-          "artists": [
-            "Angèle"
-          ],
-          "album": "Instinct",
-          "image": "https://i.scdn.co/image/ab67616d00001e0276bc7fba28c6824eaf828fd6",
-          "durationMs": 245606,
-          "url": "https://open.spotify.com/track/3m1TLSxcCwT2CfIqKfQWuG"
         }
       ]
     },
@@ -251,13 +253,6 @@
           "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
-          "id": "4azuvIO6w5uQmthX95jfL8",
-          "name": "arøne",
-          "image": "https://i.scdn.co/image/ab6761610000517451b8e4fc1a0151ce42c1f9a4",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4azuvIO6w5uQmthX95jfL8"
-        },
-        {
           "id": "3ZpEKRjHaHANcpk10u6Ntq",
           "name": "Ayra Starr",
           "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
@@ -286,11 +281,11 @@
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
         },
         {
-          "id": "1gR0gsQYfi6joyO1dlp76N",
-          "name": "Justice",
-          "image": "https://i.scdn.co/image/ab6761610000517431f6a05c867dce1ef426c2e0",
+          "id": "3jNkaOXasoc7RsxdchvEVq",
+          "name": "Chase & Status",
+          "image": "https://i.scdn.co/image/ab67616100005174f90a880bf5313e0eb14c05c9",
           "genres": [],
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+          "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
         },
         {
           "id": "3CnCGFxXbOA8bAK54jR8js",
@@ -298,6 +293,13 @@
           "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
           "genres": [],
           "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
+        },
+        {
+          "id": "7rz6ZZErn5YFDteXKhyf3g",
+          "name": "disiz",
+          "image": "https://i.scdn.co/image/ab67616100005174df9676464010e1589d65629c",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
         }
       ],
       "tracks": [
@@ -374,15 +376,15 @@
           "url": "https://open.spotify.com/track/0GUyVnGA6NwwClgtaXgWU3"
         },
         {
-          "id": "4ffqxU54Ll4YRz5NVBe77w",
-          "name": "RUINART",
+          "id": "5alYJggAtauKHZa8zPlnxX",
+          "name": "Deux puis toujours",
           "artists": [
-            "R2"
+            "Arca M"
           ],
-          "album": "7/7 : 24/24",
-          "image": "https://i.scdn.co/image/ab67616d00001e0221fc8957d575e1ed7ab42594",
-          "durationMs": 174493,
-          "url": "https://open.spotify.com/track/4ffqxU54Ll4YRz5NVBe77w"
+          "album": "Depuis toujours",
+          "image": "https://i.scdn.co/image/ab67616d00001e02afce7de0875c566fb93b0417",
+          "durationMs": 306666,
+          "url": "https://open.spotify.com/track/5alYJggAtauKHZa8zPlnxX"
         },
         {
           "id": "7wFxXTPnZOQ4z0AhPddq5n",
@@ -396,26 +398,27 @@
           "url": "https://open.spotify.com/track/7wFxXTPnZOQ4z0AhPddq5n"
         },
         {
-          "id": "5alYJggAtauKHZa8zPlnxX",
-          "name": "Deux puis toujours",
+          "id": "4ffqxU54Ll4YRz5NVBe77w",
+          "name": "RUINART",
           "artists": [
-            "Arca M"
+            "R2"
           ],
-          "album": "Depuis toujours",
-          "image": "https://i.scdn.co/image/ab67616d00001e02afce7de0875c566fb93b0417",
-          "durationMs": 306666,
-          "url": "https://open.spotify.com/track/5alYJggAtauKHZa8zPlnxX"
+          "album": "7/7 : 24/24",
+          "image": "https://i.scdn.co/image/ab67616d00001e0221fc8957d575e1ed7ab42594",
+          "durationMs": 174493,
+          "url": "https://open.spotify.com/track/4ffqxU54Ll4YRz5NVBe77w"
         },
         {
-          "id": "0898mJTnW06D7PZyduQMvO",
-          "name": "Soso",
+          "id": "1yOrvnfHb2t8CmMdfcBHTl",
+          "name": "Pilé - Gospel",
           "artists": [
-            "Kabusa Oriental Choir"
+            "Mauvais djo",
+            "Kano Choir"
           ],
-          "album": "Soso",
-          "image": "https://i.scdn.co/image/ab67616d00001e02bc5664bb945c3088f915f195",
-          "durationMs": 130285,
-          "url": "https://open.spotify.com/track/0898mJTnW06D7PZyduQMvO"
+          "album": "Pilé (Gospel)",
+          "image": "https://i.scdn.co/image/ab67616d00001e028137fce21bfc6a7c3da0db67",
+          "durationMs": 123720,
+          "url": "https://open.spotify.com/track/1yOrvnfHb2t8CmMdfcBHTl"
         }
       ]
     },
@@ -609,15 +612,17 @@
           "url": "https://open.spotify.com/track/5f60Ra5kLXb9kzhJ5A6au6"
         },
         {
-          "id": "5SaCjts8LJfDR8aHyFX2id",
-          "name": "DARKNET",
+          "id": "25LmqV3caGgXzyQqmCRYAz",
+          "name": "FBI",
           "artists": [
-            "Vald"
+            "La Mano 1.9",
+            "Ninho",
+            "Play to Sky"
           ],
-          "album": "PANDEMONIUM",
-          "image": "https://i.scdn.co/image/ab67616d00001e02f4a58aba8e16ef0c648e92e0",
-          "durationMs": 175906,
-          "url": "https://open.spotify.com/track/5SaCjts8LJfDR8aHyFX2id"
+          "album": "FBI",
+          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
+          "durationMs": 187826,
+          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
         }
       ]
     }
