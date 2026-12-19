@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:49:09.726Z",
+  "generatedAt": "2026-12-19T10:28:10.272Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -29,13 +29,6 @@
           "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
         },
         {
-          "id": "2UwqpfQtNuhBwviIC0f2ie",
-          "name": "Damso",
-          "image": "https://i.scdn.co/image/ab67616100005174301a9c599d85d89e7a90fed0",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
-        },
-        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
@@ -43,11 +36,11 @@
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
         },
         {
-          "id": "3CnCGFxXbOA8bAK54jR8js",
-          "name": "Vald",
-          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "id": "4ueh4hmRvt62k4BgP8dIS0",
+          "name": "Adèle Castillon",
+          "image": "https://i.scdn.co/image/ab67616100005174a7e7b56c29fe9fd35e02db61",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
+          "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
         },
         {
           "id": "4wuKH89QtnyauwNpBMp5RP",
@@ -57,18 +50,18 @@
           "url": "https://open.spotify.com/artist/4wuKH89QtnyauwNpBMp5RP"
         },
         {
-          "id": "69irZ4R8OsrLHjr6VmMmMg",
-          "name": "Gaël Faye",
-          "image": "https://i.scdn.co/image/ab67616100005174a2ce2feff39fb04351c7c803",
+          "id": "1gR0gsQYfi6joyO1dlp76N",
+          "name": "Justice",
+          "image": "https://i.scdn.co/image/ab6761610000517431f6a05c867dce1ef426c2e0",
           "genres": [],
-          "url": "https://open.spotify.com/artist/69irZ4R8OsrLHjr6VmMmMg"
+          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
         },
         {
-          "id": "3YBJLs7RqR0aPGBgU27nDh",
-          "name": "Werenoi",
-          "image": "https://i.scdn.co/image/ab676161000051746296c04d12f719f7ea4fe566",
+          "id": "2UwqpfQtNuhBwviIC0f2ie",
+          "name": "Damso",
+          "image": "https://i.scdn.co/image/ab67616100005174301a9c599d85d89e7a90fed0",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
+          "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
         },
         {
           "id": "3Rq3YOF9YG9YfCWD4D56RZ",
@@ -78,18 +71,25 @@
           "url": "https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ"
         },
         {
-          "id": "1gR0gsQYfi6joyO1dlp76N",
-          "name": "Justice",
-          "image": "https://i.scdn.co/image/ab6761610000517431f6a05c867dce1ef426c2e0",
+          "id": "2M3sfEXSEDYBurdjeExx6G",
+          "name": "Palm Monkey",
+          "image": "https://i.scdn.co/image/ab6761610000517402797740194204ed0ba1701b",
           "genres": [],
-          "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+          "url": "https://open.spotify.com/artist/2M3sfEXSEDYBurdjeExx6G"
         },
         {
-          "id": "5AAzeysphag0NxJxLbbVla",
-          "name": "Columbine",
-          "image": "https://i.scdn.co/image/ab67616100005174c7d564a07372c1cb0691872b",
+          "id": "3CnCGFxXbOA8bAK54jR8js",
+          "name": "Vald",
+          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
           "genres": [],
-          "url": "https://open.spotify.com/artist/5AAzeysphag0NxJxLbbVla"
+          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
+        },
+        {
+          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
+          "name": "RnBoi",
+          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
         }
       ],
       "tracks": [
@@ -109,17 +109,6 @@
           "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
         },
         {
-          "id": "3msSWckYk40B2YgYXXxI94",
-          "name": "Fade Away - MAPS Remix",
-          "artists": [
-            "Susanne Sundfør"
-          ],
-          "album": "Fade Away Remixes",
-          "image": "https://i.scdn.co/image/ab67616d00001e02521974280c4579478ce41c95",
-          "durationMs": 356729,
-          "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
-        },
-        {
           "id": "5pumvnQKWdPjszw7mj25vY",
           "name": "The Night's Coming (feat. Djo)",
           "artists": [
@@ -133,6 +122,17 @@
           "url": "https://open.spotify.com/track/5pumvnQKWdPjszw7mj25vY"
         },
         {
+          "id": "3msSWckYk40B2YgYXXxI94",
+          "name": "Fade Away - MAPS Remix",
+          "artists": [
+            "Susanne Sundfør"
+          ],
+          "album": "Fade Away Remixes",
+          "image": "https://i.scdn.co/image/ab67616d00001e02521974280c4579478ce41c95",
+          "durationMs": 356729,
+          "url": "https://open.spotify.com/track/3msSWckYk40B2YgYXXxI94"
+        },
+        {
           "id": "6bCYN6hUp2VPgSe80Gt4q3",
           "name": "KillingOnMyMind",
           "artists": [
@@ -142,6 +142,28 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02e8eabd7c632f0bc497b6dc0a",
           "durationMs": 128228,
           "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
+        },
+        {
+          "id": "73ctrsmkdu7GJS1as79hPu",
+          "name": "C'est tout moi",
+          "artists": [
+            "Adèle Castillon"
+          ],
+          "album": "(Re)belle",
+          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
+          "durationMs": 149733,
+          "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
+        },
+        {
+          "id": "1N8TTK1Uoy7UvQNUazfUt5",
+          "name": "SPIT IN MY FACE!",
+          "artists": [
+            "ThxSoMch"
+          ],
+          "album": "SPIT IN MY FACE!",
+          "image": "https://i.scdn.co/image/ab67616d00001e02c2ca118136d81cbd2f3deefd",
+          "durationMs": 147874,
+          "url": "https://open.spotify.com/track/1N8TTK1Uoy7UvQNUazfUt5"
         },
         {
           "id": "0bqOf2AaPI7Sqpc39q8Y2b",
@@ -156,28 +178,6 @@
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
         },
         {
-          "id": "1N8TTK1Uoy7UvQNUazfUt5",
-          "name": "SPIT IN MY FACE!",
-          "artists": [
-            "ThxSoMch"
-          ],
-          "album": "SPIT IN MY FACE!",
-          "image": "https://i.scdn.co/image/ab67616d00001e02c2ca118136d81cbd2f3deefd",
-          "durationMs": 147874,
-          "url": "https://open.spotify.com/track/1N8TTK1Uoy7UvQNUazfUt5"
-        },
-        {
-          "id": "73ctrsmkdu7GJS1as79hPu",
-          "name": "C'est tout moi",
-          "artists": [
-            "Adèle Castillon"
-          ],
-          "album": "(Re)belle",
-          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
-          "durationMs": 149733,
-          "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
-        },
-        {
           "id": "1tLg4ZwpX9RYhgMlAXpe9R",
           "name": "Bloodflow",
           "artists": [
@@ -189,17 +189,15 @@
           "url": "https://open.spotify.com/track/1tLg4ZwpX9RYhgMlAXpe9R"
         },
         {
-          "id": "25LmqV3caGgXzyQqmCRYAz",
-          "name": "FBI",
+          "id": "2kHnjvUOJzT81S4uSLQfM9",
+          "name": "Shoot",
           "artists": [
-            "La Mano 1.9",
-            "Ninho",
-            "Play to Sky"
+            "Yamê"
           ],
-          "album": "FBI",
-          "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
-          "durationMs": 187826,
-          "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
+          "album": "ÉBĒM",
+          "image": "https://i.scdn.co/image/ab67616d00001e02153d9113264fb55b034f959c",
+          "durationMs": 214146,
+          "url": "https://open.spotify.com/track/2kHnjvUOJzT81S4uSLQfM9"
         },
         {
           "id": "3VFaV7Mw0di4XFE84eHnrC",
@@ -288,18 +286,18 @@
           "url": "https://open.spotify.com/artist/3jNkaOXasoc7RsxdchvEVq"
         },
         {
-          "id": "3CnCGFxXbOA8bAK54jR8js",
-          "name": "Vald",
-          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
-        },
-        {
           "id": "7rz6ZZErn5YFDteXKhyf3g",
           "name": "disiz",
           "image": "https://i.scdn.co/image/ab67616100005174df9676464010e1589d65629c",
           "genres": [],
           "url": "https://open.spotify.com/artist/7rz6ZZErn5YFDteXKhyf3g"
+        },
+        {
+          "id": "3CnCGFxXbOA8bAK54jR8js",
+          "name": "Vald",
+          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
         }
       ],
       "tracks": [
@@ -425,18 +423,18 @@
     "long_term": {
       "artists": [
         {
-          "id": "790FomKkXshlbRYZFtlgla",
-          "name": "KAROL G",
-          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-        },
-        {
           "id": "3YBJLs7RqR0aPGBgU27nDh",
           "name": "Werenoi",
           "image": "https://i.scdn.co/image/ab676161000051746296c04d12f719f7ea4fe566",
           "genres": [],
           "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
+        },
+        {
+          "id": "790FomKkXshlbRYZFtlgla",
+          "name": "KAROL G",
+          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
