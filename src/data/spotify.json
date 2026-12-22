@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:28:10.272Z",
+  "generatedAt": "2026-12-22T12:25:26.292Z",
   "profile": {
     "name": "Lucarammel",
     "url": "https://open.spotify.com/user/1112759426"
@@ -15,13 +15,6 @@
           "url": "https://open.spotify.com/artist/62Jwsvqi7hW8TR9rAcfBXY"
         },
         {
-          "id": "4MvZhE1iuzttcoyepkpfdF",
-          "name": "ThxSoMch",
-          "image": "https://i.scdn.co/image/ab676161000051749d9ec0f9be851e9a7056bccd",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
-        },
-        {
           "id": "3ZpEKRjHaHANcpk10u6Ntq",
           "name": "Ayra Starr",
           "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
@@ -29,18 +22,25 @@
           "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
         },
         {
+          "id": "4MvZhE1iuzttcoyepkpfdF",
+          "name": "ThxSoMch",
+          "image": "https://i.scdn.co/image/ab676161000051749d9ec0f9be851e9a7056bccd",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/4MvZhE1iuzttcoyepkpfdF"
+        },
+        {
+          "id": "2f9PTWJfMMDTAFZcvHy1Z5",
+          "name": "OVERWERK",
+          "image": "https://i.scdn.co/image/ab67616100005174e083867c3a8e0d8d93797369",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/2f9PTWJfMMDTAFZcvHy1Z5"
+        },
+        {
           "id": "73mSg0dykFyhvU96tb5xQV",
           "name": "Hermanos Gutiérrez",
           "image": "https://i.scdn.co/image/ab67616100005174de8a185ee5eef8c0e73fe3e5",
           "genres": [],
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
-        },
-        {
-          "id": "4ueh4hmRvt62k4BgP8dIS0",
-          "name": "Adèle Castillon",
-          "image": "https://i.scdn.co/image/ab67616100005174a7e7b56c29fe9fd35e02db61",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4ueh4hmRvt62k4BgP8dIS0"
         },
         {
           "id": "4wuKH89QtnyauwNpBMp5RP",
@@ -64,11 +64,18 @@
           "url": "https://open.spotify.com/artist/2UwqpfQtNuhBwviIC0f2ie"
         },
         {
-          "id": "3Rq3YOF9YG9YfCWD4D56RZ",
-          "name": "Nujabes",
-          "image": "https://i.scdn.co/image/ab6761610000517457f19d2f179b00207bfb3155",
+          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
+          "name": "RnBoi",
+          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3Rq3YOF9YG9YfCWD4D56RZ"
+          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+        },
+        {
+          "id": "6Te49r3A6f5BiIgBRxH7FH",
+          "name": "Ninho",
+          "image": "https://i.scdn.co/image/ab676161000051747844053470fa0a138eec6662",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/6Te49r3A6f5BiIgBRxH7FH"
         },
         {
           "id": "2M3sfEXSEDYBurdjeExx6G",
@@ -78,18 +85,11 @@
           "url": "https://open.spotify.com/artist/2M3sfEXSEDYBurdjeExx6G"
         },
         {
-          "id": "3CnCGFxXbOA8bAK54jR8js",
-          "name": "Vald",
-          "image": "https://i.scdn.co/image/ab676161000051747f424b7449ae0a21541a370d",
+          "id": "2wMA0cyQGggqKOjMfUNenu",
+          "name": "TeddyBear",
+          "image": "https://i.scdn.co/image/ab676161000051741bcb20bcb1ed07d45a3f304b",
           "genres": [],
-          "url": "https://open.spotify.com/artist/3CnCGFxXbOA8bAK54jR8js"
-        },
-        {
-          "id": "4yPFe6ZiSjH5mgjDwiYZgc",
-          "name": "RnBoi",
-          "image": "https://i.scdn.co/image/ab6761610000517430cbaea627d8bc6eb4eed84d",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/4yPFe6ZiSjH5mgjDwiYZgc"
+          "url": "https://open.spotify.com/artist/2wMA0cyQGggqKOjMfUNenu"
         }
       ],
       "tracks": [
@@ -144,15 +144,16 @@
           "url": "https://open.spotify.com/track/6bCYN6hUp2VPgSe80Gt4q3"
         },
         {
-          "id": "73ctrsmkdu7GJS1as79hPu",
-          "name": "C'est tout moi",
+          "id": "3QjZsLBxzaIA0jBNEvVheT",
+          "name": "Ma Chance (OVERWERK Remix)",
           "artists": [
-            "Adèle Castillon"
+            "A Girl Named Sue",
+            "OVERWERK"
           ],
-          "album": "(Re)belle",
-          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
-          "durationMs": 149733,
-          "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
+          "album": "Ma Chance (OVERWERK Remix)",
+          "image": "https://i.scdn.co/image/ab67616d00001e026c1151c46c01c149075717e5",
+          "durationMs": 265773,
+          "url": "https://open.spotify.com/track/3QjZsLBxzaIA0jBNEvVheT"
         },
         {
           "id": "1N8TTK1Uoy7UvQNUazfUt5",
@@ -178,17 +179,6 @@
           "url": "https://open.spotify.com/track/0bqOf2AaPI7Sqpc39q8Y2b"
         },
         {
-          "id": "1tLg4ZwpX9RYhgMlAXpe9R",
-          "name": "Bloodflow",
-          "artists": [
-            "Grandbrothers"
-          ],
-          "album": "Open",
-          "image": "https://i.scdn.co/image/ab67616d00001e021b77e0e49a1586c8c249d2ef",
-          "durationMs": 358468,
-          "url": "https://open.spotify.com/track/1tLg4ZwpX9RYhgMlAXpe9R"
-        },
-        {
           "id": "2kHnjvUOJzT81S4uSLQfM9",
           "name": "Shoot",
           "artists": [
@@ -210,6 +200,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02d621943311379ba32915a226",
           "durationMs": 164914,
           "url": "https://open.spotify.com/track/3VFaV7Mw0di4XFE84eHnrC"
+        },
+        {
+          "id": "73ctrsmkdu7GJS1as79hPu",
+          "name": "C'est tout moi",
+          "artists": [
+            "Adèle Castillon"
+          ],
+          "album": "(Re)belle",
+          "image": "https://i.scdn.co/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
+          "durationMs": 149733,
+          "url": "https://open.spotify.com/track/73ctrsmkdu7GJS1as79hPu"
         }
       ]
     },
@@ -244,18 +245,18 @@
           "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
         },
         {
-          "id": "790FomKkXshlbRYZFtlgla",
-          "name": "KAROL G",
-          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
-        },
-        {
           "id": "3ZpEKRjHaHANcpk10u6Ntq",
           "name": "Ayra Starr",
           "image": "https://i.scdn.co/image/ab67616100005174c2074e9ac0e35662936cde67",
           "genres": [],
           "url": "https://open.spotify.com/artist/3ZpEKRjHaHANcpk10u6Ntq"
+        },
+        {
+          "id": "790FomKkXshlbRYZFtlgla",
+          "name": "KAROL G",
+          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
           "id": "0wiCfDEHaEcPkKZOi7Nivl",
@@ -302,17 +303,6 @@
       ],
       "tracks": [
         {
-          "id": "3TVUW7bJJWDOonkVCZxfLV",
-          "name": "Pas bête",
-          "artists": [
-            "Beendo Z"
-          ],
-          "album": "L'Élu",
-          "image": "https://i.scdn.co/image/ab67616d00001e02f31a63df8e43bc2feef2a585",
-          "durationMs": 143525,
-          "url": "https://open.spotify.com/track/3TVUW7bJJWDOonkVCZxfLV"
-        },
-        {
           "id": "25LmqV3caGgXzyQqmCRYAz",
           "name": "FBI",
           "artists": [
@@ -324,6 +314,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e02a65e69b6fa47b5cdf6dd52e5",
           "durationMs": 187826,
           "url": "https://open.spotify.com/track/25LmqV3caGgXzyQqmCRYAz"
+        },
+        {
+          "id": "3TVUW7bJJWDOonkVCZxfLV",
+          "name": "Pas bête",
+          "artists": [
+            "Beendo Z"
+          ],
+          "album": "L'Élu",
+          "image": "https://i.scdn.co/image/ab67616d00001e02f31a63df8e43bc2feef2a585",
+          "durationMs": 143525,
+          "url": "https://open.spotify.com/track/3TVUW7bJJWDOonkVCZxfLV"
         },
         {
           "id": "0I6ak8nLMqI4k233VOBVCd",
@@ -396,17 +397,6 @@
           "url": "https://open.spotify.com/track/7wFxXTPnZOQ4z0AhPddq5n"
         },
         {
-          "id": "4ffqxU54Ll4YRz5NVBe77w",
-          "name": "RUINART",
-          "artists": [
-            "R2"
-          ],
-          "album": "7/7 : 24/24",
-          "image": "https://i.scdn.co/image/ab67616d00001e0221fc8957d575e1ed7ab42594",
-          "durationMs": 174493,
-          "url": "https://open.spotify.com/track/4ffqxU54Ll4YRz5NVBe77w"
-        },
-        {
           "id": "1yOrvnfHb2t8CmMdfcBHTl",
           "name": "Pilé - Gospel",
           "artists": [
@@ -417,6 +407,17 @@
           "image": "https://i.scdn.co/image/ab67616d00001e028137fce21bfc6a7c3da0db67",
           "durationMs": 123720,
           "url": "https://open.spotify.com/track/1yOrvnfHb2t8CmMdfcBHTl"
+        },
+        {
+          "id": "4ffqxU54Ll4YRz5NVBe77w",
+          "name": "RUINART",
+          "artists": [
+            "R2"
+          ],
+          "album": "7/7 : 24/24",
+          "image": "https://i.scdn.co/image/ab67616d00001e0221fc8957d575e1ed7ab42594",
+          "durationMs": 174493,
+          "url": "https://open.spotify.com/track/4ffqxU54Ll4YRz5NVBe77w"
         }
       ]
     },
@@ -428,13 +429,6 @@
           "image": "https://i.scdn.co/image/ab676161000051746296c04d12f719f7ea4fe566",
           "genres": [],
           "url": "https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh"
-        },
-        {
-          "id": "790FomKkXshlbRYZFtlgla",
-          "name": "KAROL G",
-          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
           "id": "2UwqpfQtNuhBwviIC0f2ie",
@@ -449,6 +443,13 @@
           "image": "https://i.scdn.co/image/ab6761610000517481f47f44084e0a09b5f0fa13",
           "genres": [],
           "url": "https://open.spotify.com/artist/4q3ewBCX7sLwd24euuV69X"
+        },
+        {
+          "id": "790FomKkXshlbRYZFtlgla",
+          "name": "KAROL G",
+          "image": "https://i.scdn.co/image/ab676161000051743869e286c9043f85e8e4bc06",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla"
         },
         {
           "id": "3ZpEKRjHaHANcpk10u6Ntq",
@@ -486,13 +487,6 @@
           "url": "https://open.spotify.com/artist/73mSg0dykFyhvU96tb5xQV"
         },
         {
-          "id": "1DxLCyH42yaHKGK3cl5bvG",
-          "name": "Maria Becerra",
-          "image": "https://i.scdn.co/image/ab676161000051740087126b6230568a9ae706c1",
-          "genres": [],
-          "url": "https://open.spotify.com/artist/1DxLCyH42yaHKGK3cl5bvG"
-        },
-        {
           "id": "1lAvOODEAbUI5b51WRBbdx",
           "name": "Darci",
           "image": "https://i.scdn.co/image/ab6761610000517420c2518bdcdeb36f426e0566",
@@ -505,6 +499,13 @@
           "image": "https://i.scdn.co/image/ab6761610000517437cfef7964da2f1b983b0279",
           "genres": [],
           "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+        },
+        {
+          "id": "5If5Tdg66Q5X3L57G7A6Pn",
+          "name": "Thylacine",
+          "image": "https://i.scdn.co/image/ab67616100005174559ebf9ae5c8a573d3600b33",
+          "genres": [],
+          "url": "https://open.spotify.com/artist/5If5Tdg66Q5X3L57G7A6Pn"
         }
       ],
       "tracks": [
